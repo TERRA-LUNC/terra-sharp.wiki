@@ -1,3 +1,3 @@
-Menu
-Installation
-How to use it
+1. Menu
+1. Installation
+1. How to use it
